@@ -41,4 +41,24 @@ function merge(a, b) {
 }
 const ids = merge(10, 'John');
 // const ids = merge(10, 'John');
+//-----------------------------------------------------------------------------------------------------------
+//-----------------------------------------------------------------------------------------------------------
+//-----------------------------------------------------------------------------------------------------------
+//-----------------------------------------------------------------------------------------------------------
+//---------------------------------- 106. Generics & Constraints
+// function mergeObj(a: any, b: any) {
+//   return { ...a, ...b };
+// }
+// Type parameter name cannot be 'number'.
+// function mergeObj<T:number>(a: T, b: T) {
+//   return { ...a, ...b };
+// }
+// function mergeObj<T extends number>(a: T, b: T) {
+//   return { ...a, ...b };
+// }
+function mergeObj(a, b) {
+    return { ...a, ...b };
+}
+const merged = mergeObj({ name: 'John' }, { age: 54, role: 'admin' });
+console.log(merged);
 //# sourceMappingURL=generics.js.map
