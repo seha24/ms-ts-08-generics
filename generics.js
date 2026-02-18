@@ -7,4 +7,8 @@
 Object.defineProperty(exports, "__esModule", { value: true });
 // let names: string[] = ['John', 'Kate', 'Sawyer', 'Michael'];
 let names = ['John', 'Kate', 'Sawyer', 'Michael'];
+let store = {};
+store.name = 'John';
+store.isInstructor = false;
+let nameStore = {};
 //# sourceMappingURL=generics.js.map
