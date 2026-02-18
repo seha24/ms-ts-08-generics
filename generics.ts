@@ -70,7 +70,19 @@ const ids = merge<number, string>(10, 'John');
 //   return { ...a, ...b };
 // }
 
-function mergeObj<T extends object>(a: T, b: T) {
+// function mergeObj<T extends object>(a: T, b: T) {
+//   return { ...a, ...b };
+// }
+// const merged = mergeObj({ name: 'John' }, { age: 54, role: 'admin' });
+// console.log(merged);
+
+//-----------------------------------------------------------------------------------------------------------
+//-----------------------------------------------------------------------------------------------------------
+//-----------------------------------------------------------------------------------------------------------
+//-----------------------------------------------------------------------------------------------------------
+//---------------------------------- 107. Constraints & Multiple Generic Types
+
+function mergeObj<T extends object, U extends object>(a: T, b: U) {
   return { ...a, ...b };
 }
 const merged = mergeObj({ name: 'John' }, { age: 54, role: 'admin' });
